@@ -1,0 +1,20 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+
+# Build output
+frontend/build/
+
+# Docker
+*.log
+docker-compose.override.yml
+
+# Mac system files
+.DS_Store
+
+# dotenv files (optional)
+.env
+.env.*
+
+# VSCode settings (optional)
+.vscode/
